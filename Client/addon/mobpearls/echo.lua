@@ -117,7 +117,7 @@ function echo.install()
 
 
         for command, at in pairs(sent) do
-            if (echo.elapsed(at, now) > WINDOW) then
+            if (echo.elapsed(at, now) > ERROR_WINDOW) then
                 sent[command] = nil;
             elseif (#line >= #command and line:sub(-#command) == command) then
                 sent[command] = nil;
